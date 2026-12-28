@@ -1,0 +1,285 @@
+:root {
+    --brown: rgb(116 52 43);
+    --purple: rgb(174 143 209);
+    --beige: rgb(237 219 194);
+    --title-font: 'Caprasimo', 'RetroDisplay', Georgia, serif;
+    --body-font: 'Nunito', 'Segoe UI', Tahoma, sans-serif;
+}
+
+
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: var(--body-font);
+    color: #222;
+}
+
+img { max-width: 100%; }
+html { scroll-behavior: smooth; }
+
+.nav {
+    position: fixed;
+    top: 10px;
+    right: 5%;
+    z-index: 10;
+    background: rgb(237 219 194 / 65%);
+    backdrop-filter: blur(6px);
+    border-radius: 12px;
+    padding: 8px 22px;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 12%);
+}
+.nav ul {
+    display: flex;
+    gap: 28px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.nav a {
+    position: relative;
+    color: #222;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+.nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background: var(--brown);
+    transition: width 0.25s;
+}
+.nav a:hover::after { width: 100%; }
+
+
+.top-strip {
+    height: 100px;
+    background-image: url(webimg/img.png);
+    background-size: cover;
+}
+
+.menu-title {
+    background: linear-gradient(to bottom, var(--brown), #fff);
+    padding: 40px 5% 70px;
+    text-align: center;
+}
+.menu-title h1 {
+    margin: 0;
+    font-family: var(--title-font);
+    font-weight: 400;
+    font-size: clamp(48px, 9vw, 110px);
+    letter-spacing: 4px;
+    color: var(--beige);
+    -webkit-text-stroke: 3px var(--brown);
+    paint-order: stroke fill;
+    text-shadow: 4px 6px 0 rgb(116 52 43 / 35%);
+}
+
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 5% 70px;
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: #fff;
+    border: 3px solid var(--beige);
+    border-radius: 28px;
+    padding: 24px 20px 26px;
+    box-shadow: 0 6px 16px rgb(116 52 43 / 10%);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.menu-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 26px rgb(174 143 209 / 40%);
+}
+
+.menu-item img {
+    width: 150px;
+    height: 200px;
+    object-fit: contain;
+    padding: 12px 10px;
+    margin-bottom: 16px;
+    background: var(--beige);
+    border-radius: 24px;
+    box-shadow: 0 0 20px rgb(174 143 209 / 55%);
+    transition: transform 0.3s;
+}
+.menu-item:hover img { transform: scale(1.06) rotate(-2deg); }
+
+.menu-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    width: 100%;
+}
+.menu-info h2 {
+    margin: 0 0 8px;
+    font-family: var(--title-font);
+    font-weight: 400;
+    font-size: clamp(22px, 2.2vw, 28px);
+    color: var(--brown);
+}
+.menu-info .desc {
+    margin: 0 0 12px;
+    font-style: italic;
+    color: #6b5a52;
+    font-size: clamp(15px, 1.6vw, 18px);
+    line-height: 1.4;
+}
+.menu-info ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-info li:first-child {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 4px 18px;
+    background: var(--brown);
+    color: var(--beige);
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.menu-info li:last-child {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #555;
+}
+
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 14px;
+}
+.tag {
+    background: var(--beige);
+    color: var(--brown);
+    padding: 3px 14px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.menu-bottom-fade {
+    height: 160px;
+    background: linear-gradient(to top, var(--purple), #fff);
+}
+
+
+.contact {
+    background-color: var(--beige);
+    background-image: url(webimg/Picture10.png);
+    background-size: cover;
+    background-position: center;
+    padding: 90px 5% 30px;
+    text-align: center;
+    min-height: 400px;
+}
+.contact ul {
+    list-style: none;
+    margin: 0 0 40px;
+    padding: 0;
+    font-size: clamp(18px, 2.2vw, 25px);
+    line-height: 1.9;
+}
+.contact a {
+    color: var(--brown);
+    transition: color 0.2s;
+}
+.contact a:hover { color: var(--purple); }
+.contact p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--brown);
+}
+
+
+.js .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.js .reveal.show {
+    opacity: 1;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+    .js .reveal { opacity: 1; transform: none; }
+}
+
+
+@media (max-width: 900px) {
+    .menu-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .top-strip { height: 60px; }
+
+    .menu-grid {
+        gap: 16px;
+        padding: 30px 5% 40px;
+    }
+    .menu-item {
+        padding: 16px 12px 20px;
+        border-radius: 22px;
+    }
+    .menu-item img { width: 110px; height: 150px; }
+    .menu-info h2 { font-size: 18px; }
+    .menu-info .desc { font-size: 13px; }
+    .menu-info li:first-child { font-size: 15px; }
+    .menu-info li:last-child { font-size: 13px; }
+    .tag { font-size: 12px; padding: 2px 10px; }
+
+    .menu-bottom-fade { height: 100px; }
+
+    .contact {
+        background-image: none;
+        background-color: var(--beige);
+        padding: 50px 6% 30px;
+        min-height: 0;
+    }
+    .nav {
+    right: 50%;
+    transform: translateX(50%);
+    padding: 6px 14px;
+    width: max-content;
+    max-width: 94%;
+}
+.nav ul { gap: 14px; }
+.nav a { font-size: 12px; }
+}
+
+
+@media (max-width: 520px) {
+    .menu-grid { grid-template-columns: 1fr; }
+    .menu-item img { width: 130px; height: 180px; }
+    .menu-info h2 { font-size: 22px; }
+    .menu-info .desc { font-size: 15px; }
+    .menu-info li:last-child { font-size: 15px; }
+}

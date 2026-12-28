@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friendship Cup</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/css1.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header class="hero">
+    <nav class="nav">
+        <ul>
+            <li><a href="#menu">MENU</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#rating">FEEDBACKS</a></li>
+            <li><a href="#visit">VISIT</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </nav>
+    <div class="hero-imgs">
+        <img class="hero-logo" src="CSS/webimg/picture7.png" alt="Friendship Cup logo">
+        <img src="CSS/webimg/picture3.png" alt="Coffee shop interior with purple seating">
+        <img src="CSS/webimg/picture2.png" alt="Coffee shop counter and tables">
+    </div>
+</header>
+
+<section class="menu" id="menu">
+    <div class="M">
+        <img class="float" src="CSS/webimg/ice-chocolate.png" alt="Ice chocolate">
+        <img class="float" src="CSS/webimg/ice-red-tea.png" alt="Ice red tea">
+        <img class="float" src="CSS/webimg/iced-americano.png" alt="Iced americano">
+        <img class="float" src="CSS/webimg/ice-matcha.png" alt="Ice Matcha">
+    </div>
+
+    <div class="menu-text reveal">
+        <h1>Menu</h1>
+        <p>For more options of different drinks with details,<br>reach the full menu by clicking here:</p>
+        <a class="btn" href="index2.html">Full menu</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="card reveal">
+        <h4>Who are we?</h4>
+        <p>We are a group of friends that each one is an independent barista or barman. The story of our coffee shop represents our friendship in reality, which is full of Love, Fun and Coziness.</p>
+    </div>
+
+    <div class="card reveal">
+        <h4>Services</h4>
+        <ul>
+            <li>Indoor/outdoor sitting areas.</li>
+            <li>Diverse drink tastes and textures.</li>
+            <li>Online/onsite ordering.</li>
+            <li>Exclusive discounts and gifts for specific category.</li>
+        </ul>
+    </div>
+
+    <div class="card reveal">
+        <h4>News</h4>
+       <ul>
+    <li>2 new drinks coming soon.</li>
+    <li>Follow us on Instagram for offers and updates.</li>
+</ul>
+    </div>
+</section>
+
+<section class="rating" id="rating">
+    <article class="review reveal">
+        <div class="review-head">
+            <div class="avatar">E</div>
+            <h5>Elle Josh</h5>
+        </div>
+        <p>You have to try it, even if you are alone…</p>
+        <div class="stars">★★★★★</div>
+    </article>
+
+    <article class="review reveal">
+        <div class="review-head">
+            <div class="avatar">J</div>
+            <h5>John Jerlad</h5>
+        </div>
+        <p>It’s not just a café, it’s Home!</p>
+        <div class="stars">★★★★★</div>
+    </article>
+
+    <article class="review reveal">
+        <div class="review-head">
+            <div class="avatar">A</div>
+            <h5>Andrew Kim</h5>
+        </div>
+        <p>A very nice café with adorable service and tasty drinks.</p>
+        <div class="stars">★★★★★</div>
+    </article>
+
+    <article class="review reveal">
+        <div class="review-head">
+            <div class="avatar">J</div>
+            <h5>Jasmine Spring</h5>
+        </div>
+        <p>Cozy place, friendly baristas and the best iced latte in town!</p>
+        <div class="stars">★★★★★</div>
+    </article>
+</section>
+
+<section class="visit" id="visit">
+    <h3 class="visit-title">Visit us</h3>
+    <div class="visit-cards">
+        <div class="visit-card reveal">
+            <h4>Opening hours</h4>
+            <ul>
+                <li><span>Every day</span><span>10:00 AM – 11:00 PM</span></li>
+            </ul>
+        </div>
+        <div class="visit-card reveal">
+            <h4>Find us</h4>
+            <p>Write your street and city here</p>
+            <a class="btn small" href="MAPS-LINK" target="_blank" rel="noopener">Open in Maps</a>
+        </div>
+    </div>
+</section>
+
+<footer class="contact" id="contact">
+    <ul>
+    <li><a href="https://instagram.com/friendship_cup" target="_blank" rel="noopener">@friendship_cup</a></li>
+    <li><a href="tel:+963939155082">+963-939155082</a></li>
+    <li><a href="mailto:friendshipcup@gmail.com">friendshipcup@gmail.com</a></li>
+</ul>
+    <p>Friendship Cup 2026 &copy;</p>
+</footer>
+
+<script>
+    
+    const items = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('show');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.15 });
+    items.forEach((el) => observer.observe(el));
+</script>
+
+</body>
+</html>
